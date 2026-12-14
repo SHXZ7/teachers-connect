@@ -35,8 +35,6 @@ from routes.group_routes import router as GroupRouter
 from routes.simple_test_routes import router as TestRouter
 from database import test_connection
 
-import utils.transport
-import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup
